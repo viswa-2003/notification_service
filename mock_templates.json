@@ -1,0 +1,13 @@
+[
+  {
+    "template_id": "WELCOME_EMAIL",
+    "type": "email",
+    "subject": "Welcome, {{name}}!",
+    "body": "Thank you for joining our service."
+  },
+  {
+    "template_id": "ORDER_CONFIRMATION_SMS",
+    "type": "sms",
+    "body": "Your order {{order_id}} has been confirmed!"
+  }
+]
